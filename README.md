@@ -2,7 +2,7 @@
 
 A repeatable way to define your **Ideal Customer Profile (ICP)** and score any lead against it — with a clear **GO / NOT YET / NO-GO** verdict instead of a vague "this could work."
 
-**Companion repos:** [positioning-messaging-gem](https://github.com/zSofisticated/positioning-messaging-gem) · [cold-outreach-personalizer](https://github.com/zSofisticated/cold-outreach-personalizer)
+**Companion repos:** [positioning-messaging-gem](https://github.com/zSofisticated/positioning-messaging-gem) · [cold-outreach-personalizer](https://github.com/zSofisticated/cold-outreach-personalizer) · [value-proposition-gem](https://github.com/zSofisticated/value-proposition-gem)
 
 ---
 
@@ -46,7 +46,8 @@ It never invents signals: if information is missing, it says so and asks.
 
 1. **[Positioning & Messaging Gem](https://github.com/zSofisticated/positioning-messaging-gem)** — defines *what* you say
 2. **ICP Gem (this repo)** — defines *who* is worth pursuing
-3. **[Cold Outreach Personalizer](https://github.com/zSofisticated/cold-outreach-personalizer)** — writes first lines, but only for GO leads
+3. **[Value Proposition Builder](https://github.com/zSofisticated/value-proposition-gem)** — what each buyer and partner gets, in numbers
+4. **[Cold Outreach Personalizer](https://github.com/zSofisticated/cold-outreach-personalizer)** — writes first lines, but only for GO leads
 
 ---
 
