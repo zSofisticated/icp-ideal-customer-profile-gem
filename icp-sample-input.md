@@ -1,6 +1,6 @@
 # Sample Input: Building the ICP + Scoring a Lead
 
-**User's answers when building the ICP (fractional GTM/AI advisory practice):**
+**User's answers when building the ICP (example: a fractional GTM/AI advisory practice):**
 
 - **Company profile:** B2B SaaS, Series A-C, 30-150 employees, EMEA-based.
 - **Buyer persona:** Decision-maker is VP Marketing, Head of Marketing, or
