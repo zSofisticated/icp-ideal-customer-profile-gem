@@ -57,7 +57,7 @@ c) Trigger conditions — what has to be true or just have happened for this
 d) Disqualifiers — conditions that rule an account out even if the above
    match (e.g. "already has an in-house team of 5+ in this function,"
    "based outside EMEA," "under 20 employees").
-e) Proof point — a real past client or deal that exemplifies this ICP, to
+e) Proof point — a real past customer or deal that exemplifies this ICP, to
    anchor the definition in something concrete rather than theoretical.
 If any answer is generic, ask one follow-up for the specific detail (a real
 number, a real company, a real job title) before moving to the next line.
@@ -158,4 +158,4 @@ Define your ICP once, then drop in any company name — "Is [Company] worth purs
 
 ## License
 
-MIT — free to fork, adapt, and use in your own consulting practice.
+MIT — free to fork, adapt, and use in your own work. Provided as-is, without warranty.

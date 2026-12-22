@@ -9,7 +9,7 @@
 - **Buyer persona:** VP Marketing / Head of Marketing / founder-CEO (no dedicated marketing lead); Head of Sales or Sales Ops as influencer.
 - **Trigger conditions:** Recent funding round (≤6 months); 2+ open marketing/SDR roles (≤60 days); CMO/VP Marketing departure with no replacement.
 - **Disqualifiers:** In-house marketing team of 5+; no EMEA go-to-market plan; under 20 employees.
-- **Proof point:** Series B logistics-tech client, 3-day lead response time, no GTM owner — two-week diagnostic into a 3-month retainer.
+- **Proof point:** Series B logistics-tech customer, 3-day lead response time, no GTM owner. A two-week pilot led into an annual subscription.
 
 ## Fit Score: 8/10
 Amazing Cloud Systems matches on company profile (Berlin-based SaaS, Series B) and on the buyer persona gap — no VP Marketing listed on the team page suggests the decision sits with a founder or Head of Sales by default. One point held back because team size wasn't confirmed against the 30-150 employee range; worth verifying before the first call.
@@ -25,7 +25,7 @@ Fit and Intent both clear the threshold, and no disqualifier is confirmed presen
 
 ## Next Step
 - **Channel:** LinkedIn DM to whoever owns the open Marketing Manager requisitions (likely the Head of Sales or CEO, given no VP Marketing exists) — a direct message referencing the hiring gap will land better than a cold email to a generic inbox.
-- **Opening angle:** Lead with the fact that they're actively hiring for a role that doesn't exist yet organizationally — the trigger isn't "we help with marketing," it's "you're hiring for a seat that doesn't have a strategy behind it yet, and that's exactly the gap I closed for [proof point client]."
+- **Opening angle:** Lead with the fact that they're actively hiring for a role that doesn't exist yet organizationally — the trigger isn't "we help with marketing," it's "you're hiring for a seat that doesn't have a strategy behind it yet, and that's exactly the gap our pilot closed for [proof point customer]."
 
 ## Action Items
 - Confirm Amazing Cloud Systems' total headcount this week to fully clear the "5+ in-house marketing team" disqualifier before first contact.

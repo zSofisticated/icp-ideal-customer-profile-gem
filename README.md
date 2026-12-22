@@ -53,7 +53,9 @@ It never invents signals: if information is missing, it says so and asks.
 
 ## About
 
-Built by **Zsofia Raffa** — GTM and AI growth expert with 15+ years of B2B marketing experience across EMEA.
+A personal learning project by **Zsofia Raffa**, a B2B marketing and AI practitioner with 15+ years of experience across EMEA.
 [zsofisticated.com](https://zsofisticated.com) · [LinkedIn](https://www.linkedin.com/in/zsofia-raffa)
 
-*License: MIT — free to fork, adapt, and use.*
+> Personal project. Not a commercial service and not affiliated with, or endorsed by, my employer. Sample companies and people are fictional. Do not enter confidential or personal data into any AI tool unless your organisation's policy allows it.
+
+*License: MIT. Free to fork, adapt and use. Provided as-is, without warranty.*
